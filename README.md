@@ -23,6 +23,8 @@
   <img src="assets/stats-dark.svg" width="420" alt="GitHub stats: 6 repositories, 5 stars" />
 </picture>
 
+<a href="https://github.com/mohamedtrabelsi729/mohamedtrabelsi729/actions/workflows/update-stats.yml"><img src="https://github.com/mohamedtrabelsi729/mohamedtrabelsi729/actions/workflows/update-stats.yml/badge.svg" alt="Update GitHub stats card: passing" /></a>
+
 </div>
 
 <picture>
