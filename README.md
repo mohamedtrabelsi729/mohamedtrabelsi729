@@ -16,22 +16,19 @@
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=mohamedtrabelsi729&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=mohamedtrabelsi729&mode=dark&v=2026-11-11" width="100%" alt="Mohamed Trabelsi's repositories as a metro map, one line per language" />
-</picture>
-
 ## About
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=mohamedtrabelsi729&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-about?username=mohamedtrabelsi729&mode=dark&v=2026-11-11" width="100%" alt="About Mohamed Trabelsi: Open-source maintainer" />
-</picture>
+Web developer from Tunisia. I build clean, responsive websites with HTML, CSS, JavaScript and TypeScript. I share my school projects and personal work here.
 
 ## Projects
 
-<a href="https://github.com/mohamedtrabelsi729/mohamed-trabelsi-tp-web"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=0&r=mohamed-trabelsi-tp-web&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=0&r=mohamed-trabelsi-tp-web&mode=dark&v=2026-11-11" width="49%" alt="mohamed-trabelsi-tp-web: Travaux pratiques de Programmation Web 1 – ESEN La Manouba. Cinq mini-projets en HTML, CSS et JavaScript : CV/portfolio, restaurant, to-do list, convertisseur, Pierre–Feuille–Ciseaux." /></picture></a> <a href="https://github.com/mohamedtrabelsi729/projet-web-equipe-52"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=1&r=projet-web-equipe-52&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=1&r=projet-web-equipe-52&mode=dark&v=2026-11-11" width="49%" alt="projet-web-equipe-52: Site statique EcoCamp Tunisie - projet web equipe 52" /></picture></a>
-<a href="https://github.com/mohamedtrabelsi729/BENA"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=2&r=BENA&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=2&r=BENA&mode=dark&v=2026-11-11" width="49%" alt="BENA: Bena Tunisian" /></picture></a> <a href="https://github.com/mohamedtrabelsi729/portfoli"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=3&r=portfoli&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=3&r=portfoli&mode=dark&v=2026-11-11" width="49%" alt="portfoli: Mon Portfolio" /></picture></a> <a href="https://github.com/mohamedtrabelsi729/jus-mt"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=4&r=jus-mt&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=4&r=jus-mt&mode=dark&v=2026-11-11" width="49%" alt="jus-mt: Site vitrine de boissons pétillantes, en arabe, français et anglais" /></picture></a>
+| Project | Stack | Description |
+|:--|:--|:--|
+| **[mohamed-trabelsi-tp-web](https://github.com/mohamedtrabelsi729/mohamed-trabelsi-tp-web)** | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /> | Travaux pratiques de Programmation Web 1 – ESEN La Manouba. Cinq mini-projets : CV/portfolio, restaurant, to-do list, convertisseur, Pierre–Feuille–Ciseaux. |
+| **[projet-web-equipe-52](https://github.com/mohamedtrabelsi729/projet-web-equipe-52)** | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> | Site statique EcoCamp Tunisie, projet web en équipe. |
+| **[BENA](https://github.com/mohamedtrabelsi729/BENA)** | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> | Bena Tunisian. |
+| **[portfoli](https://github.com/mohamedtrabelsi729/portfoli)** | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> | Mon Portfolio. |
+| **[jus-mt](https://github.com/mohamedtrabelsi729/jus-mt)** | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> | Site vitrine JUS MT, boissons pétillantes tunisiennes, en arabe, français et anglais. |
 
 ## Tech Stack
 
@@ -46,21 +43,14 @@
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=mohamedtrabelsi729&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=mohamedtrabelsi729&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, HTML, CSS, JavaScript" />
-</picture>
-
 ## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=mohamedtrabelsi729&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=mohamedtrabelsi729&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
 
 <div align="center">
 
-<a href="https://github.com/mohamedtrabelsi729"><img src="https://github-readme-streak-stats.herokuapp.com?user=mohamedtrabelsi729&hide_border=true&theme=tokyonight" width="100%" alt="GitHub streak" /></a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com?user=mohamedtrabelsi729&hide_border=true&theme=default" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=mohamedtrabelsi729&hide_border=true&theme=tokyonight" width="100%" alt="GitHub streak" />
+</picture>
 
 </div>
 
