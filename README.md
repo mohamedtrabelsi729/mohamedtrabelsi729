@@ -3,7 +3,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=180&section=header&text=Mohamed%20Trabelsi&fontSize=45&fontColor=ffffff" width="100%" alt="Mohamed Trabelsi" />
 
 <a href="https://github.com/mohamedtrabelsi729">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Web+Developer+%C2%B7+Tunisia;HTML+%C2%B7+CSS+%C2%B7+JavaScript;Always+learning+new+things&center=true&width=600&height=45&font=Fira+Code&color=6a11cb" alt="Web developer from Tunisia" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com?lines=Web+Developer+%C2%B7+Tunisia;HTML+%C2%B7+CSS+%C2%B7+JavaScript;Always+learning+new+things&center=true&width=600&height=45&font=Fira+Code&color=6a11cb" />
+    <img src="https://readme-typing-svg.herokuapp.com?lines=Web+Developer+%C2%B7+Tunisia;HTML+%C2%B7+CSS+%C2%B7+JavaScript;Always+learning+new+things&center=true&width=600&height=45&font=Fira+Code&color=a78bfa" alt="Web developer from Tunisia" />
+  </picture>
 </a>
 
 <br/>
