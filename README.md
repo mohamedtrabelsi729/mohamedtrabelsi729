@@ -28,8 +28,6 @@
   <img src="https://www.gitskins.com/api/section/metro-about?username=mohamedtrabelsi729&mode=dark&v=2026-11-11" width="100%" alt="About Mohamed Trabelsi: Open-source maintainer" />
 </picture>
 
-<sub>Every line is a language I write; every stop is one of my projects.</sub>
-
 ## Projects
 
 <a href="https://github.com/mohamedtrabelsi729/mohamed-trabelsi-tp-web"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=0&r=mohamed-trabelsi-tp-web&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=0&r=mohamed-trabelsi-tp-web&mode=dark&v=2026-11-11" width="49%" alt="mohamed-trabelsi-tp-web: Travaux pratiques de Programmation Web 1 – ESEN La Manouba. Cinq mini-projets en HTML, CSS et JavaScript : CV/portfolio, restaurant, to-do list, convertisseur, Pierre–Feuille–Ciseaux." /></picture></a> <a href="https://github.com/mohamedtrabelsi729/projet-web-equipe-52"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=1&r=projet-web-equipe-52&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=mohamedtrabelsi729&i=1&r=projet-web-equipe-52&mode=dark&v=2026-11-11" width="49%" alt="projet-web-equipe-52: Site statique EcoCamp Tunisie - projet web equipe 52" /></picture></a>
