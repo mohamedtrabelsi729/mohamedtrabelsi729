@@ -69,5 +69,3 @@
 ## Connect
 
 <a href="https://github.com/mohamedtrabelsi729">GitHub</a> · <a href="https://portfolio-mohamed-trabelsi-9oeezt.freebuff.site">Website</a>
-
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mohamedtrabelsi729">GitSkins</a></sub>
